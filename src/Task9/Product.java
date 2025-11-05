@@ -11,6 +11,10 @@ public abstract class Product {
     }
 
     public abstract void displayDetails();
+    
+    public double computeTotalCost(double quantity){
+        return Price * quantity;
+    }
 
 
 
