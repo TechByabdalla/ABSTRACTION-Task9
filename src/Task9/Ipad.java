@@ -8,4 +8,10 @@ public class Ipad extends Product{
         super(name, price);
         this.brand = brand;
     }
+
+    public void displayDetails() {
+        System.out.println("Phone Name: " + Name);
+        System.out.println("Price: $" + Price);
+        System.out.println("Brand: " + brand);
+    }
 }
