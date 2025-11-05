@@ -8,5 +8,9 @@ public class Main {
         comp1.displayDetails();
         System.out.println(" ");
         ipad1.displayDetails();
+
+        System.out.println("\nThe concrete method that computes a value ");
+        System.out.println("The net cost of 10 HP Envy computers is : " +"$"+comp1.computeTotalCost(10));
+        System.out.println("The net cost of 8 Galaxy S22 is : " +"$"+ ipad1.computeTotalCost(8));
     }
 }
